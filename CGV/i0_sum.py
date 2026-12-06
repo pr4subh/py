@@ -1,0 +1,4 @@
+a = int(input("a:"))
+b = int(input("b:"))
+
+print(f"Sum is {a+b}")
